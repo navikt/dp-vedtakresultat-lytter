@@ -11,7 +11,7 @@ repositories {
 dependencies {
 
     // Naisful app
-    implementation("com.github.navikt.tbd-libs:naisful-app:20261201.1510")
+    implementation("com.github.navikt.tbd-libs:naisful-app:20261202.0840")
 
     // Json (de)serialisering
     implementation(libs.bundles.jackson)
